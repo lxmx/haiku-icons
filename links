@@ -1011,6 +1011,14 @@ apps org.gnome.Meld kdiff3
 apps org.gnome.SimpleScan skanlite
 apps org.gnome.Snapshot ../devices/camera-web
 apps org.gnome.Software muon
+apps org.libreoffice.LibreOffice.base libreoffice-base
+apps org.libreoffice.LibreOffice.calc libreoffice-calc
+apps org.libreoffice.LibreOffice.draw libreoffice-draw
+apps org.libreoffice.LibreOffice.impress libreoffice-impress
+apps org.libreoffice.LibreOffice.main libreoffice-main
+apps org.libreoffice.LibreOffice.math libreoffice-math
+apps org.libreoffice.LibreOffice.startcenter libreoffice-main
+apps org.libreoffice.LibreOffice.writer libreoffice-writer
 apps org.libretro.RetroArch retroarch
 apps org.nomacs.ImageLounge nomacs
 apps org.openmw.OpenMW openmw
